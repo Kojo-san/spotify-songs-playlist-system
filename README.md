@@ -7,7 +7,7 @@ et surcharge d'opérateurs (Partie 2).
 
 ## Aperçu
 
-**Partie 1 — Analyse de données**
+**Partie 1 - Analyse de données**
 
 | Répartition des écoutes par année | Matrice de corrélation |
 |---|---|
@@ -17,7 +17,7 @@ et surcharge d'opérateurs (Partie 2).
 |---|
 | ![Régression](part1/plots/1.8-output.png) |
 
-**Partie 2 — Système de playlist (POO)**
+**Partie 2 - Système de playlist (POO)**
 
 ![Diagramme de classes](assets/part2-class-diagram.png)
 
@@ -54,13 +54,13 @@ pip install -r requirements.txt
 
 ## Utilisation
 
-**Partie 1** — ouvrir et exécuter le notebook :
+**Partie 1** - ouvrir et exécuter le notebook :
 
 ```bash
 jupyter notebook part1/notebook/song-analysis.ipynb
 ```
 
-**Partie 2** — lancer les tests manuels depuis la racine du projet :
+**Partie 2** - lancer les tests manuels depuis la racine du projet :
 
 ```bash
 python part2/main.py
